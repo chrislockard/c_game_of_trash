@@ -2,6 +2,8 @@
 
 "Trash" card game implemented in C
 
+[Rules Reference](https://bicyclecards.com/how-to-play/trash)
+
 ## Objective
 
 Be the first player to get rid of all your cards by playing them in order from 1
